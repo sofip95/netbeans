@@ -1,0 +1,7 @@
+com\mycompany\app1\DatabaseConfig.class
+com\mycompany\app1\UserRepository.class
+com\mycompany\app1\UserService.class
+com\mycompany\app1\UserValidator.class
+com\mycompany\app1\App1.class
+com\mycompany\app1\UserDTO.class
+com\mycompany\app1\InvalidUserDataException.class
